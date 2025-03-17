@@ -12,7 +12,7 @@ For example:
 Path of configuration file of `i3WM` is `~/.config/i3/config`
 
 ## Creating dotfiles folder
-We want to create a folder inside all config files are copied so we can upload that.
+We want to create a folder inside which all config files are copied.
 
 We will create a dotfiles folder in `HOME` directory
 
