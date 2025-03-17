@@ -7,7 +7,7 @@ These are hidden files.
 
 Example of dotfile is `.bashrc` in your `HOME` directory
 
-These dotfiles are generally used for configuration of your files.
+These dotfiles are used for configuration of your programs.
 
 ## Problem
 If you move to another computer or OS and need to get the same configuration and setup which you had on your previous computer. Having these dotfiles can be very useful.
